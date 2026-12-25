@@ -1,0 +1,37 @@
+{
+  "so_ca": 5,
+  "so_lo_hong_phat_hien": 0,
+  "thoi_gian_giay": 2.208,
+  "chi_tiet": [
+    {
+      "nhom": "API2 Xac thuc",
+      "ten_ca": "GET /profile voi JWT bi sua chu ky",
+      "an_toan": true,
+      "ghi_chu": "status=401 (an toan phai la 401)"
+    },
+    {
+      "nhom": "API1 BOLA",
+      "ten_ca": "PUT /profile sua SDT cua tai khoan 'hhm'",
+      "an_toan": true,
+      "ghi_chu": "status=403 (an toan phai la 403/404)"
+    },
+    {
+      "nhom": "API5 BFLA",
+      "ten_ca": "Customer goi DELETE /menu/14",
+      "an_toan": true,
+      "ghi_chu": "status=403 (an toan phai la 403)"
+    },
+    {
+      "nhom": "API4 Rate limit",
+      "ten_ca": "POST /reset-password goi 6 lan/phut",
+      "an_toan": true,
+      "ghi_chu": "cac ma trang thai cuoi: [200, 200, 200, 200, 429] (an toan phai co 429)"
+    },
+    {
+      "nhom": "API3 Mass assignment",
+      "ten_ca": "PATCH /profile kem \"role\":\"Employee\"",
+      "an_toan": true,
+      "ghi_chu": "role sau khi patch = Customer (an toan: truong role bi bo qua)"
+    }
+  ]
+}

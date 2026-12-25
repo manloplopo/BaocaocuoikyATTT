@@ -1,0 +1,6 @@
+﻿nhom,ten_ca,mong_doi_an_toan,thuc_te_an_toan,ket_qua,ghi_chu
+API2 Xac thuc,GET /profile voi JWT bi sua chu ky,True,True,PASS,status=401 (an toan phai la 401)
+API1 BOLA,PUT /profile sua SDT cua tai khoan 'hhm',True,True,PASS,status=403 (an toan phai la 403/404)
+API5 BFLA,Customer goi DELETE /menu/14,True,True,PASS,status=403 (an toan phai la 403)
+API4 Rate limit,POST /reset-password goi 6 lan/phut,True,True,PASS,"cac ma trang thai cuoi: [200, 200, 200, 200, 429] (an toan phai co 429)"
+API3 Mass assignment,"PATCH /profile kem ""role"":""Employee""",True,True,PASS,role sau khi patch = Customer (an toan: truong role bi bo qua)
